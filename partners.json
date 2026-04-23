@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Yale Law School",
+    "slug": "yale-law-school",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Our partnership with Yale Law School began in 2012 when we collaborated on the groundbreaking 'Access to Justice in Rural India' initiative. This pioneering program brought Yale law students to India for intensive fieldwork, where they documented over 2,000 cases of legal barriers faced by marginalized communities. The research conducted during this period laid the foundation for several policy reforms and established best practices for legal aid delivery that are still referenced today.",
+    "description_modern": "From 2020 to 2025, our collaboration with Yale has evolved into the 'Digital Legal Literacy Program,' a cutting-edge initiative that combines technology with legal education. Yale faculty and students have helped us develop AI-powered legal information tools and created comprehensive online courses in constitutional law and human rights. Together, we've trained over 5,000 paralegals across India and established virtual legal clinics in 15 states. The partnership has also produced three joint research papers on the intersection of technology and access to justice, published in leading international law journals.",
+    "description_clinic": "The Yale-LexAssist Legal Clinic operates in Delhi, Mumbai, and Bangalore, providing free legal assistance to economically disadvantaged individuals. Since its inception, the clinic has handled over 3,500 cases, with a success rate of 76%. Yale law students participate in semester-long rotations, gaining hands-on experience in Indian constitutional law while contributing to real community impact. The clinic specializes in women's rights, labor disputes, and housing matters."
+  },
+  {
+    "id": 2,
+    "name": "Harvard Law School",
+    "slug": "harvard-law-school",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Harvard Law School became our partner in 2010 through the 'Harvard-India Legal Education Exchange.' This historic collaboration focused on comparative constitutional law studies and established the first comprehensive database of Indian Supreme Court judgments accessible to international researchers. Harvard professors conducted workshops on legal reasoning and case analysis that transformed how we approach legal education in India. The exchange program brought over 100 Harvard students to India and sent 50 Indian law students to Harvard, creating a lasting bridge between legal communities.",
+    "description_modern": "Our current partnership with Harvard centers on the 'Justice Innovation Lab,' launched in 2021. This initiative explores how emerging technologies can improve court efficiency and legal service delivery. Harvard's institutional resources have enabled us to pilot blockchain-based evidence management systems and develop predictive analytics for case outcome assessment. The collaboration has resulted in two white papers on judicial reform and has influenced policy discussions at the highest levels of Indian judiciary. We jointly conduct an annual symposium on 'Law and Technology in Developing Economies' that attracts participants from across Asia.",
+    "description_clinic": "The Harvard-LexAssist Clinical Program operates mobile legal aid units that travel to remote areas of India. These clinics have served over 4,200 clients in rural and tribal regions where legal services are traditionally unavailable. Harvard clinical fellows supervise teams of local advocates and law students, focusing on land rights, environmental justice, and indigenous peoples' rights. The program has been recognized by the United Nations Development Programme as a model for rural legal aid delivery."
+  },
+  {
+    "id": 3,
+    "name": "Woxsen School of Law",
+    "slug": "woxsen-school-of-law",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Since 2014, Woxsen School of Law has been our primary partner in central India for legal education innovation. Our early collaboration focused on developing modern curriculum frameworks that integrate practical skills with theoretical knowledge. We jointly established the 'Entrepreneur's Legal Clinic' which became the first of its kind in India, providing legal support to startups and small businesses. This pioneering work helped position Woxsen as a leader in business law education.",
+    "description_modern": "From 2020 onwards, our partnership with Woxsen has centered on the 'Corporate Law and Governance Initiative.' This program provides training in corporate compliance, intellectual property, and startup law. We've co-developed specialized courses in FinTech regulation and cryptocurrency law, keeping pace with India's rapidly evolving digital economy. Woxsen students participate in our internship program, with many going on to prestigious positions in corporate law firms. Together, we've organized five national conferences on business law and published a comprehensive guide to Indian startup legal requirements.",
+    "description_clinic": "The Woxsen-LexAssist Business Law Clinic in Hyderabad specializes in providing affordable legal services to small and medium enterprises, startups, and individual entrepreneurs. The clinic has assisted over 1,800 businesses with incorporation, intellectual property protection, and contract drafting. This unique clinic model has been replicated in three other cities and is credited with helping hundreds of startups navigate India's complex regulatory environment."
+  },
+  {
+    "id": 4,
+    "name": "National Law School of India University (NLSIU)",
+    "slug": "nlsiu-bangalore",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Our collaboration with NLSIU Bangalore dates back to 2009, making it one of our oldest and most productive partnerships. Early initiatives focused on public interest litigation and constitutional law research. Together, we documented landmark cases that shaped Indian jurisprudence and created teaching materials used across India's national law schools. NLSIU faculty played a crucial role in developing our initial case database architecture and legal research methodologies.",
+    "description_modern": "The modern phase of our NLSIU partnership revolves around the 'Human Rights Documentation Project' and the 'Environmental Law Initiative.' We've jointly created India's most comprehensive human rights violation database and have filed several influential public interest litigations on environmental protection. NLSIU students and faculty contribute to our policy research wing, producing reports that inform legislative reforms. Our annual 'Constitutional Law Moot Court Competition,' co-hosted with NLSIU, has become one of India's most prestigious legal competitions, attracting over 200 teams nationwide.",
+    "description_clinic": "The NLSIU-LexAssist Public Interest Law Clinic is headquartered in Bangalore and operates satellite offices in Karnataka's district courts. This clinic has litigated over 2,500 cases involving fundamental rights violations, environmental degradation, and government accountability. Several of its cases have reached the Supreme Court and resulted in significant precedents. The clinic is staffed by senior advocates, NLSIU faculty, and advanced law students, creating an exceptional learning environment."
+  },
+  {
+    "id": 5,
+    "name": "NALSAR University of Law",
+    "slug": "nalsar-hyderabad",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "NALSAR joined our network in 2011 with a focus on legal aid and social justice. Our early projects included establishing legal literacy camps in Telangana's rural areas and creating vernacular legal education materials. NALSAR's expertise in clinical legal education helped us design effective training programs for grassroots legal workers. The university's research on access to justice barriers provided crucial insights that shaped our organizational strategy.",
+    "description_modern": "Currently, our partnership with NALSAR emphasizes cyber law and digital rights. Together, we've launched the 'Digital Rights Advocacy Initiative' which educates citizens about online privacy, data protection, and digital freedom of speech. NALSAR's Center for Cyber Law collaborates with our technology team to analyze emerging legal challenges in artificial intelligence, social media regulation, and digital surveillance. We've jointly published three comprehensive reports on India's digital legal landscape and contributed to parliamentary committee discussions on data protection legislation.",
+    "description_clinic": "The NALSAR-LexAssist Digital Rights Clinic in Hyderabad is India's first legal clinic specializing in technology law issues. It provides free legal assistance on matters involving cyber bullying, online fraud, data breaches, and digital privacy violations. The clinic has handled over 800 cases and conducted awareness workshops reaching more than 10,000 citizens. It serves as a model for similar clinics being established in other major cities."
+  },
+  {
+    "id": 6,
+    "name": "National Law University, Delhi",
+    "slug": "nlu-delhi",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "NLU Delhi partnered with us in 2013 to strengthen legal education in India's capital region. Initial collaborations focused on criminal law reform and judicial process improvement. We worked together to analyze trial delays in Delhi courts and proposed reforms that were eventually adopted by the Delhi High Court. NLU Delhi's faculty contributed significantly to our criminal law resources and case commentaries.",
+    "description_modern": "The contemporary NLU Delhi partnership centers on the 'Criminal Justice Reform Initiative' and 'Legal Education Innovation Program.' We're jointly developing an alternative dispute resolution center and piloting mediation programs for minor criminal offenses. NLU Delhi students participate in our court observation project, which monitors trial proceedings to ensure adherence to legal standards. Together, we've organized six national seminars on criminal justice reform and contributed recommendations to the Law Commission of India.",
+    "description_clinic": "The NLU Delhi-LexAssist Criminal Defense Clinic provides representation to undertrial prisoners and individuals accused of minor offenses who cannot afford legal counsel. Operating in Delhi's district courts, the clinic has assisted over 2,000 accused persons, securing bail for hundreds and achieving acquittals in numerous cases. The clinic is recognized for its rigorous standards and has received awards from legal aid authorities."
+  },
+  {
+    "id": 7,
+    "name": "Jindal Global Law School",
+    "slug": "jindal-global",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Jindal Global Law School became our partner in 2015, bringing international perspectives to our work. Early collaborations included comparative law studies and international human rights projects. Jindal's global faculty network helped us establish connections with legal institutions worldwide and introduced best practices from various jurisdictions. Together, we organized India's first international conference on access to justice, attended by delegates from 25 countries.",
+    "description_modern": "Our current partnership with Jindal focuses on the 'Global Legal Education Exchange' and 'International Human Rights Advocacy.' Jindal students participate in our international internship program, and we co-host an annual summer school on comparative constitutional law. Jointly, we're developing online courses on international law and human rights that have enrolled over 3,000 students globally. The partnership has produced collaborative research on India's engagement with international legal frameworks and has organized five international moot court competitions.",
+    "description_clinic": "The Jindal-LexAssist International Rights Clinic in Sonipat specializes in cases involving international law dimensions, including refugee rights, transnational business disputes, and international family law matters. The clinic has handled over 600 cases and has successfully represented clients before international human rights bodies. It's staffed by attorneys with international law expertise and Jindal faculty members, providing students with unique exposure to international legal practice."
+  },
+  {
+    "id": 8,
+    "name": "Gujarat National Law University",
+    "slug": "gnlu-gandhinagar",
+    "logo_url": "/placeholder.svg",
+    "description_historic": "Gujarat National Law University joined our partnership network in 2014, with initial focus on commercial law and arbitration. We collaborated on research projects examining India's arbitration framework and its impact on business disputes. GNLU's expertise in alternate dispute resolution helped us develop mediation training programs that have since been adopted across multiple states. Together, we established Gujarat's first legal aid center specializing in commercial disputes for small businesses.",
+    "description_modern": "The modern phase of our GNLU partnership emphasizes 'Commercial Law Innovation' and 'Dispute Resolution Technology.' We're jointly developing an online dispute resolution platform for commercial cases and have created comprehensive training modules on construction law, banking regulations, and insolvency. GNLU faculty contribute to our business law database, and students participate in our corporate legal internship program. Together, we've organized four national conferences on commercial law reform and published two books on arbitration practice in India.",
+    "description_clinic": "The GNLU-LexAssist Commercial Mediation Clinic in Gandhinagar provides mediation and arbitration services for business disputes, particularly for MSMEs and individual entrepreneurs. The clinic has successfully resolved over 1,200 commercial disputes, saving parties significant time and litigation costs. It operates a training center for mediators and has trained over 500 professionals in commercial dispute resolution techniques. The clinic is recognized as a model for effective commercial mediation in India."
+  }
+]
